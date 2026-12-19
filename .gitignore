@@ -1,0 +1,71 @@
+# ==========================================
+# Dados privados / não redistribuíveis
+# ==========================================
+# Base raspada do Transfermarkt (não publicar!)
+jogadores_5_grandes_ligas.csv
+criacao_base/
+
+# Demais bases CSV de entrada (FBref / Kaggle)
+cleaned_*.csv
+players_data_light-*.csv
+*.csv
+
+# ==========================================
+# Python
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter / caches
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+
+# ==========================================
+# Streamlit e segredos locais
+# ==========================================
+.streamlit/secrets.toml
+.env
+
+# ==========================================
+# IDEs e sistema operacional
+# ==========================================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# Arquivos temporários de LaTeX (caso suba o .tex)
+# ==========================================
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.lof
+*.lot
+*.acn
+*.acr
+*.alg
+*.glg
+*.glo
+*.gls
+*.ist
